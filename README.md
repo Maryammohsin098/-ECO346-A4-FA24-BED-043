@@ -10,8 +10,8 @@ To reproduce: `pip install -r requirements.txt`, then `python code/assignment4.p
 Food insecure = FIES raw score of 4 or more out of 8. Households with missing `fies_raw` are dropped. All shares use `hhweight`.
 
 ## 1. District shares  
-`Districts with a value:` 126. The map file has 133 units, so 7 are unsurveyed: five Balochistan districts, Azad Jammu and Kashmir, and Gilgit-Baltistan./
-`Districts with fewer than 50 households:` 7 (Sherani 26, Duki 37, Shaheed Sikandar Abad 37, Lasbela 43, Kohlu 44, Awaran 46, etc)./
+`Districts with a value:` 126. The map file has 133 units, so 7 are unsurveyed: five Balochistan districts, Azad Jammu and Kashmir, and Gilgit-Baltistan.  
+`Districts with fewer than 50 households:` 7 (Sherani 26, Duki 37, Shaheed Sikandar Abad 37, Lasbela 43, Kohlu 44, Awaran 46, etc).  
 `Range of district shares:` 0.7% to 58.8%.  
 
 ## 2. Two classifications
@@ -47,13 +47,13 @@ This can have negative impacts as vague information can lead to inaccurate polic
 
 
 ## 4. Your district: Hafizabad
-|:---|:---|
 |**Share:**| 6.4% |
+|:---|:---|
 |**Households:** | 153 | 
 |**Rank:** | 26th of 126 |
-|**Class:** | 1, the lowest class on both maps |
-|**Reliability**| Yes, the estimates are reasonably reliable as the focus district contains more than 50 households and so it can be colored well on maps |
-
+|**Class:** | 1, the lowest class on both maps |  
+  
+**Reliability** Yes, the estimates are reasonably reliable as the focus district contains more than 50 households and so it can be colored well on maps.   
 **Caution for readers:** 6.4% is the exactly upper limit of the quantile class, and Hafizabad sits exactly on the boundary. Moreover, the 95% confidence interval is about 2.8%-10.0%, which is not tiny.  
 
 
