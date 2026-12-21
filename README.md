@@ -67,14 +67,14 @@ The original graph was a comparison between two maps, one colored by district, w
 The redesign shows the 126 districts ranked by share from lowest to highest. Each has a dot for its estimate and a line for its 95% confidence interval. Dot size shows how many households were surveyed, color shows province, and a black ring marks districts with fewer than 50 households. The dot plot is rich in accurate information with proper labels, titles, and legends to make accurate comparisons.  
 
 **What the Redesign excels at:**  
-- [x] The redesign treats small samples fairly by showing wide lines and small dots directly, as can be seen from the seven districts with less than fifty households.  
-- [x]It also avoids classification clashes, such as, the five classes force districts with almost identical values into different colors, and creates sharp edges where the data is smooth. But the dot plot has no such breaks.  
-- [x]Exact values and rankings are readable, you can read that Hafizabad is about 6.4%, 26th lowest, and compare it directly with the national 12.9% line.  
+- :white_check_mark: The redesign treats small samples fairly by showing wide lines and small dots directly, as can be seen from the seven districts with less than fifty households.  
+- :white_check_mark: It also avoids classification clashes, such as, the five classes force districts with almost identical values into different colors, and creates sharp edges where the data is smooth. But the dot plot has no such breaks.  
+- :white_check_mark: Exact values and rankings are readable, you can read that Hafizabad is about 6.4%, 26th lowest, and compare it directly with the national 12.9% line.  
 
 **What the Redesign lacks:**  
 However, the redesign has its downsides as well.  
-- [ ] It loses geography which the maps give to compare how the neighbors of a district are affected, for example Balochistan and its surroundings are a cluster with similar issues.  
-- [ ] Moreover, 126 rows of data is lot to fit in a single graph, causing it to be tall.
+- :x: It loses geography which the maps give to compare how the neighbors of a district are affected, for example Balochistan and its surroundings are a cluster with similar issues.  
+- :x: Moreover, 126 rows of data is lot to fit in a single graph, causing it to be tall.
 
 **Conclusion:**
 Overall, the redesign is better for accurate values and telling which districts are actually worse off but is poor at answering problem areas geographically.The maps are good for a general outlook on the clusters and problem areas, whereas dot plot is better for a more in depth analysis.
