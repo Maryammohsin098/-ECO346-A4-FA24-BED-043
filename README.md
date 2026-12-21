@@ -29,11 +29,12 @@ When publishing, Jenks is more honest about the severity of the districts, howev
 
 
 ## 3. Province against district
-### Province	          Share
-Khyber Pakhtunkhwa	    9.0%
-Punjab (with Islamabad)	12.7%
-Sindh                  	13.8%
-Balochistan	            20.9%
+| Province | Share |
+|:---|:---|
+| Khyber Pakhtunkhwa | 9.0% |
+| Punjab (with Islamabad) |	12.7% |
+| Sindh |	13.8% |
+| Balochistan	| 20.9% ||
 
 
 ![Figure 2](figures/fig2_province_vs_district.svg)
@@ -46,12 +47,14 @@ This can have negative impacts as vague information can lead to inaccurate polic
 
 
 ## 4. Your district: Hafizabad
-**Share:** 6.4%.
-**Households:** 153 
-**Rank:** 26th of 126
-**Class:** 1, the lowest class on both maps.
-**Reliability** Yes, the estimates are reasonably reliable as the focus district contains more than 50 households and so it can be colored well on maps.
-Caution for readers is that 6.4% is also exactly the upper limit of the quantile class, and Hafizabad sits exactly on the boundary. Moreover, the 95% confidence interval is about 2.8%-10.0%, which is not tiny.
+
+|**Share:**| 6.4% |
+|**Households:** | 153 | 
+|**Rank:** | 26th of 126 |
+|**Class:** | 1, the lowest class on both maps |
+|**Reliability**| Yes, the estimates are reasonably reliable as the focus district contains more than 50 households and so it can be colored well on maps |
+
+**Caution for readers:** 6.4% is the exactly upper limit of the quantile class, and Hafizabad sits exactly on the boundary. Moreover, the 95% confidence interval is about 2.8%-10.0%, which is not tiny.
 
 
 ## 5. Critique and redesign
