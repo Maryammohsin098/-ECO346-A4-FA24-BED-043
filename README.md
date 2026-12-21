@@ -22,7 +22,7 @@ Food insecure = FIES raw score of 4 or more out of 8. Households with missing `f
 | Quantile | 6.4 / 9.7 / 14.3 / 21.1 / 58.8	| 26 / 25 / 25 / 25 / 25
 | Fisher-Jenks | 7.5 / 14.8 / 23.0 / 32.0 / 58.8 | 34 / 44 / 31 / 12 / 5
 
-**Why are the two maps different?**  
+- **Why are the two maps different?**  
 Quantile puts roughly the same number of districts in each class causing the map to look equally red, even when shares are very close. For example 14.2% vs 14.4%.  
 Whereas Jenks keeps a pale color except for extreme cases of severity in districts with a dark red color. Jenks looks for natural gaps in data to assign colors to districts.  
 When publishing, Jenks is more honest about the severity of the districts, however the top class is driven by Awaran, 58% for 46 households which is not ideal.  
@@ -53,28 +53,28 @@ This can have negative impacts as vague information can lead to inaccurate polic
 |**Rank:** | 26th of 126 |
 |**Class:** | 1, the lowest class on both maps |  
   
-**Reliability** Yes, the estimates are reasonably reliable as the focus district contains more than 50 households and so it can be colored well on maps.   
-**Caution for readers:** 6.4% is the exactly upper limit of the quantile class, and Hafizabad sits exactly on the boundary. Moreover, the 95% confidence interval is about 2.8%-10.0%, which is not tiny.  
+- **Reliability** Yes, the estimates are reasonably reliable as the focus district contains more than 50 households and so it can be colored well on maps.   
+- **Caution for readers:** 6.4% is the exactly upper limit of the quantile class, and Hafizabad sits exactly on the boundary. Moreover, the 95% confidence interval is about 2.8%-10.0%, which is not tiny.  
 
 
 ## 5. Critique and redesign
 ![Figure 3](figures/fig3_redesign_dotplot.svg)
 
-**The Original**  
+**The Original:**  
 The original graph was a comparison between two maps, one colored by district, while the other colored by province. The gradient color suggests the level of food insecure households, grouped into five classes. The graph's main message is to tell apart from areas with high or low food insecurity.  
 
-**The Redesign**  
+**The Redesign:**  
 The redesign shows the 126 districts ranked by share from lowest to highest. Each has a dot for its estimate and a line for its 95% confidence interval. Dot size shows how many households were surveyed, color shows province, and a black ring marks districts with fewer than 50 households. The dot plot is rich in accurate information with proper labels, titles, and legends to make accurate comparisons.  
 
-**What the Redesign excels at**  
-The redesign treats small samples fairly by showing wide lines and small dots directly, as can be seen from the seven districts with less than fifty households.  
-It also avoids classification clashes, such as, the five classes force districts with almost identical values into different colors, and creates sharp edges where the data is smooth. But the dot plot has no such breaks.  
-Exact values and rankings are readable, you can read that Hafizabad is about 6.4%, 26th lowest, and compare it directly with the national 12.9% line.  
+**What the Redesign excels at:**  
+- [x] The redesign treats small samples fairly by showing wide lines and small dots directly, as can be seen from the seven districts with less than fifty households.  
+- [x]It also avoids classification clashes, such as, the five classes force districts with almost identical values into different colors, and creates sharp edges where the data is smooth. But the dot plot has no such breaks.  
+- [x]Exact values and rankings are readable, you can read that Hafizabad is about 6.4%, 26th lowest, and compare it directly with the national 12.9% line.  
 
-**What the Redesign lacks**  
+**What the Redesign lacks:**  
 However, the redesign has its downsides as well.  
-It loses geography which the maps give to compare how the neighbors of a district are affected, for example Balochistan and its surroundings are a cluster with similar issues.  
-Moreover, 126 rows of data is lot to fit in a single graph, causing it to be tall.
+- [ ] It loses geography which the maps give to compare how the neighbors of a district are affected, for example Balochistan and its surroundings are a cluster with similar issues.  
+- [ ] Moreover, 126 rows of data is lot to fit in a single graph, causing it to be tall.
 
-**Conclusion**
+**Conclusion:**
 Overall, the redesign is better for accurate values and telling which districts are actually worse off but is poor at answering problem areas geographically.The maps are good for a general outlook on the clusters and problem areas, whereas dot plot is better for a more in depth analysis.
