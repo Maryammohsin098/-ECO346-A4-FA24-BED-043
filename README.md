@@ -9,17 +9,17 @@ To reproduce: `pip install -r requirements.txt`, then `python code/assignment4.p
 
 Food insecure = FIES raw score of 4 or more out of 8. Households with missing `fies_raw` are dropped. All shares use `hhweight`.
 
-## 1. District shares and the join
+## 1. District shares
 * Districts with a value: 126. The map file has 133 units, so 7 are unsurveyed: five Balochistan districts, Azad Jammu and Kashmir, and Gilgit-Baltistan.
-* Districts with fewer than 50 households: 7 (Sherani 26, Duki 37, Shaheed Sikandar Abad 37, Lasbela 43, Kohlu 44, Awaran 46, and one more). The count is 7 whether you use all households or only those with valid FIES answers.
+* Districts with fewer than 50 households: 7 (Sherani 26, Duki 37, Shaheed Sikandar Abad 37, Lasbela 43, Kohlu 44, Awaran 46, etc).
 * Range of district shares: 0.7% to 58.8%.
 
 ## 2. Two classifications
 ![Figure 1](figures/fig1_district_maps.svg)
 
-                  Upper limit of each class          (%)	Districts per class
-Quantile	      6.4 / 9.7 / 14.3 / 21.1 / 58.8	      26 / 25 / 25 / 25 / 25
-Fisher-Jenks  	7.5 / 14.8 / 23.0 / 32.0 / 58.8	      34 / 44 / 31 / 12 / 5
+| Upper limit of each class | (%)	Districts per class |
+| Quantile | 6.4 / 9.7 / 14.3 / 21.1 / 58.8	| 26 / 25 / 25 / 25 / 25
+| Fisher-Jenks | 7.5 / 14.8 / 23.0 / 32.0 / 58.8 | 34 / 44 / 31 / 12 / 5
 
 **Why are the two maps different?**
 Quantile puts roughly the same number of districts in each class causing the map to look equally red, even when shares are very close. For example 14.2% vs 14.4%.
