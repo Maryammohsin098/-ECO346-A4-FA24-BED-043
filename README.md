@@ -17,7 +17,7 @@ Food insecure = FIES raw score of 4 or more out of 8. Households with missing `f
 ## 2. Two classifications
 ![Figure 1](figures/fig1_district_maps.svg)
 
-|Upper limit of each class|(%) Districts per class|
+| Method | Upper limit of each class | (%) Districts per class |
 |:---|:---|:---|
 | Quantile | 6.4 / 9.7 / 14.3 / 21.1 / 58.8	| 26 / 25 / 25 / 25 / 25
 | Fisher-Jenks | 7.5 / 14.8 / 23.0 / 32.0 / 58.8 | 34 / 44 / 31 / 12 / 5
